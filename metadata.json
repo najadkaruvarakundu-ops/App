@@ -1,0 +1,6 @@
+{
+  "name": "MoneyMate",
+  "description": "100% offline personal finance manager for Indian Rupees (INR) with Room database, dark glassmorphism UI, accounting-accurate ledger, debts, loans, EMI manager, savings, investments, reports, calculator, PIN lock, and JSON/CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
